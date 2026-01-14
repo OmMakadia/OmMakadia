@@ -1,16 +1,39 @@
-## Hi there 👋
+## 👋 Hi, I'm Om Makadia
 
-<!--
-**OmMakadia/OmMakadia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Full-Stack Developer** and **Business Development Executive (BDE)** with experience in building scalable web applications and managing business growth initiatives.
 
-Here are some ideas to get you started:
+I enjoy working at the intersection of **technology, strategy, and execution**, contributing both as a developer and as a business-focused professional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I Work With
+
+- **Frontend:** Next.js, React, HTML, CSS, Tailwind  
+- **Backend:** Node.js, APIs, Databases  
+- **Full-Stack Development:** End-to-end web application development  
+- **Business Development:** Client acquisition, partnerships, growth strategies  
+- **Management:** Team coordination, project planning, execution  
+- **Tools:** Git, GitHub, Linux, VS Code  
+
+---
+
+## 🧩 Current Focus
+
+- Building production-ready **full-stack web applications**
+- Leading and contributing to **business development initiatives**
+- Managing projects with a balance of **technical delivery and business goals**
+- Writing clean, maintainable, and scalable code
+
+---
+
+## 📌 Featured Projects
+
+- Full-Stack Web Applications (Next.js & React)
+- Invoice Generator
+- Timeline Swap (Snap-based project)
+- Business-oriented web platforms and internal tools
+
+---
+
+📫 **Let’s connect:**  
+- GitHub: https://github.com/OmMakadia
